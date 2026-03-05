@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Portafolio, Hoja de Vida, Nikoll Katherine Garcia Toloza</title>
+</head>
+<body>
+
+    <!--NAV-->
+    <nav class="navbar">
+        <div class="logo">Kathe</div>
+        <ul class="menu">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#contacto">Contactos</a></li>
+        </ul>
+        <a class="btn" href="#contacto">Contáctame</a>
+    </nav>
+
+    <!--HER / BANNER (imagen 1080x550 como background)-->
+    <header id="inicio" class="banner">
+        <div class="banner-texto">
+            <h1>Descubriendo el mundo del Marketing y del Diseño</h1>
+            <p>Exploro nuevas formas de expresar ideas y contar historias.</p>
+
+            <div class="cta-group">
+                <a class="tbn-primario" href="#proyectos">Ver Proyectos</a>
+                <a class="btn-secundario" href="#sobre">Sobre Mi</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!--Sobre Mi-->
+        <section id="sobre" class="container panel">
+            <h2>Perfil</h2>
+            <p>Soy estudiante de Publicidad y Marketing Digital, interesada en crear ideas que conecten con las personas.
+               Me gusta aprender sobre comunicación, tendencias y estrategias para desarrollar proyectos creativos.
+               Busco seguir creciendo profesionalmente y aportar nuevas ideas en el mundo de la publicidad
+            </p>
+        </section>
+        <!-- SERVICIOS -->
+    <section id="servicios" class="container panel">
+      <h2>Mis Servicios</h2>
+      <div class="tarjetas">
+        <article class="card">
+          <h3>Creación de contenido para redes sociales</h3>
+          <p>Diseño y desarrollo de publicaciones creativas que ayudan a las marcas a comunicar mejor su mensaje.</p>
+        </article>
+        <article class="card">
+          <h3>Diseño básico de piezas publicitarias</h3>
+          <p>Creación de imágenes y materiales visuales para promocionar productos o servicios de forma atractiva.</p>
+        </article>
+        <article class="card">
+          <h3>Apoyo en estrategias de marketing digital</h3>
+          <p>Ayuda en la planificación de ideas y acciones para mejorar la presencia de una marca en internet</p>
+        </article>
+      </div>
+    </section>
+    <!-- HABILIDADES (TABLA) -->
+    <section class="container panel">
+      <h2>Habilidades y Herramientas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Habilidad</th>
+            <th>Nivel</th>
+            <th>Experiencia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Illustrator,Corel &amp; Photoshop</td>
+            <td>Intermedio</td>
+            <td>3 años</td>
+          </tr>
+          <tr>
+            <td>Creaciónd de contenido para redes sociales</td>
+            <td>Intermedio</td>
+            <td>3 años</td>
+          </tr>
+          <tr>
+            <td>Estrategias de Marketing digital</td>
+            <td>Basico</td>
+            <td>2 años</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- PROYECTOS (EJEMPLO CON IMÁGENES Y LISTA) -->
+    <section id="proyectos" class="container panel">
+      <h2>Proyectos</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="img/spiderman.jpeg" alt="Miniatura del Proyecto 1">
+          <div class="card-content">
+            <h3>Proyecto 1 – Poster de Spiderman</h3>
+            <ol>
+              <li>Concepto: Póster inspirado en la película Avengers: Endgame con una estética de acción y estilo cinematográfico.</li>
+              <li>Diseño: Uso del personaje Spider-Man y el símbolo de los Vengadores para crear una composición llamativa.</li>
+              <li>Objetivo: Captar la atención del público y transmitir la emoción del universo de Marvel Studios.</li>
+            </ol>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/POSTER FINAL.png" alt="Miniatura del Proyecto 2">
+          <div class="card-content">
+            <h3>Proyecto 2 – Poster Gorillaz</h3>
+            <ol>
+              <li>Concepto: Póster informativo sobre la banda virtual Gorillaz, mostrando su identidad visual y musical.</li>
+              <li>Diseño: Uso de ilustraciones de los personajes de la banda y una composición dividida con colores contrastantes.</li>
+              <li>Objetivo: Presentar información sobre la banda, sus álbumes y su estilo artístico de forma visual y llamativa.</li>
+            </ol>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/PRESENTACIÓN.png" alt="Miniatura del Proyecto 3">
+          <div class="card-content">
+            <h3>Proyecto 3 – Branding</h3>
+            <ol>
+              <li>Concepto: Creación del logo para la marca Puffin, representando una identidad divertida y juvenil para snacks.</li>
+              <li>Diseño: Ilustración de una calavera con gorra combinada con un maíz, usando colores llamativos y estilo moderno.</li>
+              <li>Objetivo: Construir una imagen de marca atractiva y fácil de reconocer para promocionar los nachos sabor fuego-limón.</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO + REDES -->
+    <section id="contacto" class="container panel">
+      <h2>Contáctame</h2>
+      <form class="contact-form">
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" type="text" placeholder="Tu nombre completo" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Correo</label>
+          <input id="email" type="email" placeholder="tunombre@correo.com" required />
+        </div>
+
+        <div class="field full">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primario">Enviar</button>
+        </div>
+      </form>
+
+      <div class="redes">
+        <a class="social fb" href="https://www.facebook.com/share/1AmBibXNpR/" aria-label="Facebook">Facebook</a>
+        <a class="social ig" href="https://www.instagram.com/katheri_neg?igsh=NWh5eWhhN2tsYXM0" aria-label="Instagram">Instagram</a>
+        <a class="social tk" href="https://www.tiktok.com/@nkgt00?_r=1&_t=ZS-94RfltaLFiv" aria-label="TikTok">TikTok</a>
+        <a class="social be" href="https://www.behance.net/katherinegarca15" aria-label="Behance">Behance</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Portafolio de Katherine Garcia. Todos los derechos reservados.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+    </main>
+    
+</body>
+</html>
